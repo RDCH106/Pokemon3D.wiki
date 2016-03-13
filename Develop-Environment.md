@@ -1,4 +1,4 @@
-# How to configure the develop environment #
+### How to configure the develop environment ###
 
 Download the project using the command:
 
